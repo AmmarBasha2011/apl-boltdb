@@ -2,7 +2,7 @@
   "name": "boltdb",
   "package": "boltdb",
   "version": "1.0.0",
-  "title": "مكتبة boltdb — مكتبة boltdb للغة APL للغة APL",
+  "title": "مكتبة boltdb للغة APL",
   "description": "مكتبة boltdb للغة APL. كلمات عربية للغة APL تلف حزمة boltdb.",
   "entry": "boltdb_funcs.py",
   "license": "PSF-2.0",

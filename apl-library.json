@@ -1,20 +1,20 @@
 {
-  "name": "boltdb",
-  "package": "boltdb",
-  "version": "1.0.0",
-  "title": "مكتبة boltdb للغة APL",
-  "description": "مكتبة boltdb للغة APL. كلمات عربية للغة APL تلف حزمة boltdb.",
-  "entry": "boltdb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boltdb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boltdb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boltdb"
+ "name": "boltdb",
+ "package": "boltdb",
+ "version": "1.0.0",
+ "title": "مكتبة boltdb للغة APL",
+ "description": "قاعدة بيانات Bolt بأسماء عربية: كتابة ترويسات الصفحات ومعرّفاتها.",
+ "entry": "boltdb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boltdb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boltdb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boltdb"
 }
